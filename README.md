@@ -1,5 +1,3 @@
-# nsw-public-transport-powerbi-dashboard
-Interactive Power BI dashboard analysing NSW public transport ridership recovery after COVID-19, passenger satisfaction and fare card trends, with DAX measures and insights for senior managers and the public.
 # NSW Public Transport Insights Dashboard (Power BI)
 
 An interactive Power BI report analysing how New South Wales public transport has recovered since COVID-19, how satisfied passengers are with each travel mode, and how different fare card groups are travelling.
